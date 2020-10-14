@@ -1,7 +1,5 @@
 
 
-## IronSource Mediation
-
 This guide is intended for publishers who want to use the Google Mobile Ads SDK to load and display ads from ironSource through mediation.
 
 
@@ -32,24 +30,13 @@ The `com.distriqt.admob.IronSource` ANE includes the IronSource SDK and the AdMo
 
 To add the ANE download it from the repository and add it to your application:
 
-- [com.distriqt.admob.IronSource.ane](https://github.com/distriqt/ANE-Adverts-Mediation/raw/master/lib/com.distriqt.admob.IronSource.ane)
+- [com.distriqt.admob.IronSource.ane](https://github.com/distriqt/ANE-Adverts-Mediation/raw/master/lib/ironsource/com.distriqt.admob.IronSource.ane)
 
 Add the extension id to your application descriptor:
 
 ```xml
 <extensions>
-    <extensionID>com.distriqt.Core</extensionID>
-    <extensionID>com.distriqt.playservices.Ads</extensionID>
-    <extensionID>com.distriqt.playservices.Base</extensionID>
-
-    <extensionID>androidx.appcompat</extensionID>
-    <extensionID>androidx.browser</extensionID>
-    <extensionID>androidx.core</extensionID>
-    <extensionID>androidx.vectordrawable</extensionID>
-    <extensionID>androidx.constraintlayout</extensionID>
-    <extensionID>com.google.code.gson</extensionID>
-
-    <extensionID>com.distriqt.Adverts</extensionID>
+    <!-- OTHER EXTENSIONS -->
 
     <extensionID>com.distriqt.admob.IronSource</extensionID>
 </extensions>

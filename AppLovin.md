@@ -1,6 +1,4 @@
 
-## AppLovin Mediation
-
 This guide is intended for publishers who want to use the Google Mobile Ads SDK to load and display ads from AppLovin Ads via mediation. It covers how to add AppLovin to an ad unit's mediation configuration , how to set up Ad Network Optimization (ANO), and how to integrate the AppLovin SDK and adapter into an Android app.
 
 
@@ -86,23 +84,13 @@ The `com.distriqt.admob.AppLovin` ANE includes the AppLovin SDK and the AdMob Ap
 
 To add the ANE download it from the repository and add it to your application:
 
-- [com.distriqt.admob.AppLovin.ane](https://github.com/distriqt/ANE-Adverts-Mediation/raw/master/lib/com.distriqt.admob.AppLovin.ane)
+- [com.distriqt.admob.AppLovin.ane](https://github.com/distriqt/ANE-Adverts-Mediation/raw/master/lib/applovin/com.distriqt.admob.AppLovin.ane)
 
 Add the extension id to your application descriptor:
 
 ```xml
 <extensions>
-    <extensionID>com.distriqt.Core</extensionID>
-    <extensionID>com.distriqt.playservices.Ads</extensionID>
-    <extensionID>com.distriqt.playservices.Base</extensionID>
-
-    <extensionID>androidx.appcompat</extensionID>
-    <extensionID>androidx.browser</extensionID>
-    <extensionID>androidx.core</extensionID>
-    <extensionID>androidx.vectordrawable</extensionID>
-    <extensionID>com.google.code.gson</extensionID>
-
-    <extensionID>com.distriqt.Adverts</extensionID>
+    <!-- OTHER EXTENSIONS -->
 
     <extensionID>com.distriqt.admob.AppLovin</extensionID>
 </extensions>
